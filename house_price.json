@@ -1,0 +1,27 @@
+[
+  {
+    "price": 13300000,
+    "area": 7420,
+    "furnishingstatus": "furnished"
+  },
+  {
+    "price": 12250000,
+    "area": 8960,
+    "furnishingstatus": "furnished"
+  },
+  {
+    "price": 3200000,
+    "area": 3500,
+    "furnishingstatus": "semi-furnished"
+  },
+  {
+    "price": 4500000,
+    "area": 4200,
+    "furnishingstatus": "furnished"
+  },
+  {
+    "price": 2800000,
+    "area": 3100,
+    "furnishingstatus": "unfurnished"
+  }
+]
